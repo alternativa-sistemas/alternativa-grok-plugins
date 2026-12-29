@@ -1,0 +1,14 @@
+{
+  "name": "portal-alternativa",
+  "displayName": "Portal Alternativa",
+  "version": "1.0.0",
+  "description": "Conecta a conta do Portal Alternativa, o Financeiro e a Cotação Online do comprador.",
+  "author": {
+    "name": "Alternativa Sistemas"
+  },
+  "homepage": "https://portal.alternativasistemas.com.br/conector",
+  "license": "MIT",
+  "keywords": ["portal-alternativa", "financeiro-alternativa", "cotacao-alternativa"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

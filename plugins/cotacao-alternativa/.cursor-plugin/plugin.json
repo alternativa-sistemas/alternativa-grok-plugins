@@ -1,0 +1,14 @@
+{
+  "name": "cotacao-alternativa",
+  "displayName": "Cotação Alternativa",
+  "version": "1.0.0",
+  "description": "Consulta cotações e edita rascunhos do comprador na Cotação Online.",
+  "author": {
+    "name": "Alternativa Sistemas"
+  },
+  "homepage": "https://portal.alternativasistemas.com.br/conector/cotacao",
+  "license": "MIT",
+  "keywords": ["cotacao-alternativa", "portal-alternativa"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "financeiro-alternativa",
+  "displayName": "Financeiro Alternativa",
+  "version": "1.0.0",
+  "description": "Consulta o Financeiro da conta conectada pelo Portal Alternativa.",
+  "author": {
+    "name": "Alternativa Sistemas"
+  },
+  "homepage": "https://portal.alternativasistemas.com.br/conector/financeiro",
+  "license": "MIT",
+  "keywords": ["financeiro-alternativa", "portal-alternativa"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

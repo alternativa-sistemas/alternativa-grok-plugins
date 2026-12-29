@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "financeiro-alternativa": {
+      "url": "https://portal.alternativasistemas.com.br/mcp/catalogo/financeiro",
+      "auth": { "CLIENT_ID": "portal-mcp-grok" }
+    }
+  }
+}

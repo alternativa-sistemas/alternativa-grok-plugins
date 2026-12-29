@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portal-alternativa": {
+      "url": "https://portal.alternativasistemas.com.br/mcp/catalogo",
+      "auth": { "CLIENT_ID": "portal-mcp-grok" }
+    }
+  }
+}

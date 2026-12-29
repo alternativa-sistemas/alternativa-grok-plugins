@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cotacao-alternativa": {
+      "url": "https://portal.alternativasistemas.com.br/mcp/catalogo/cotacao",
+      "auth": { "CLIENT_ID": "portal-mcp-grok" }
+    }
+  }
+}

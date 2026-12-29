@@ -1,0 +1,49 @@
+{
+  "name": "alternativa-sistemas",
+  "owner": {
+    "name": "Alternativa Sistemas"
+  },
+  "metadata": {
+    "description": "Conectores do Portal Alternativa, do Financeiro e da Cotação Online.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "portal-alternativa",
+      "source": "portal-alternativa",
+      "description": "Conecta a conta do Portal Alternativa, o Financeiro e a Cotação Online do comprador.",
+      "version": "1.0.0",
+      "author": { "name": "Alternativa Sistemas" },
+      "homepage": "https://portal.alternativasistemas.com.br/conector",
+      "license": "MIT",
+      "keywords": ["portal-alternativa", "financeiro-alternativa", "cotacao-alternativa"],
+      "logo": "assets/logo.png",
+      "category": "productivity"
+    },
+    {
+      "name": "financeiro-alternativa",
+      "source": "financeiro-alternativa",
+      "description": "Consulta o Financeiro da conta conectada pelo Portal Alternativa.",
+      "version": "1.0.0",
+      "author": { "name": "Alternativa Sistemas" },
+      "homepage": "https://portal.alternativasistemas.com.br/conector/financeiro",
+      "license": "MIT",
+      "keywords": ["financeiro-alternativa", "portal-alternativa"],
+      "logo": "assets/logo.png",
+      "category": "productivity"
+    },
+    {
+      "name": "cotacao-alternativa",
+      "source": "cotacao-alternativa",
+      "description": "Consulta cotações e edita rascunhos do comprador na Cotação Online.",
+      "version": "1.0.0",
+      "author": { "name": "Alternativa Sistemas" },
+      "homepage": "https://portal.alternativasistemas.com.br/conector/cotacao",
+      "license": "MIT",
+      "keywords": ["cotacao-alternativa", "portal-alternativa"],
+      "logo": "assets/logo.png",
+      "category": "productivity"
+    }
+  ]
+}
